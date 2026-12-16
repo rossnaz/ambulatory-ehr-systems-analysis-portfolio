@@ -6,6 +6,7 @@
 This repository models the core responsibilities of an **Epic Ambulatory Systems Analyst Associate**: translating outpatient clinic bottlenecks into formal technical specifications, building and validating relational SQL queries, executing structured QA test scripts, and writing end-user troubleshooting documentation to prevent recurring operational errors.
 
 ## Repository Structure
+* **[`docs/workflow_optimization_case_study.md`](docs/workflow_optimization_case_study.md):** Lean Six Sigma root-cause analysis and future-state Mermaid workflow diagram for outpatient intake and scheduling error prevention.
 * **[`docs/report_specification.md`](docs/report_specification.md):** Complete functional and technical specification (`AMB-RPT-042`) for an outpatient chronic care-gap and no-show recovery report, including parameter prompts, ICD-10 inclusion/exclusion rules, and column transformations.
 * **[`sql/01_schema_and_seed.sql`](sql/01_schema_and_seed.sql) & [`sql/02_report_queries.sql`](sql/02_report_queries.sql):** Normalized 6-table SQLite database schema (`Departments`, `Providers`, `Patients`, `Diagnoses`, `Appointments`, `Clinical_Metrics`) and production queries calculating patient outreach priority and recoverable clinic revenue.
 * **[`qa/test_script_matrix.md`](qa/test_script_matrix.md):** End-to-end QA validation matrix verifying edge-case exclusions (`TEST_PATIENT`, advance cancellations) and clinical threshold logic.
